@@ -1,0 +1,11 @@
+{
+  "name": "2bft",
+  "owner": { "name": "2BFT (Two Boys From Town)", "url": "https://2bft.in" },
+  "plugins": [
+    {
+      "name": "2bft-animated-short-film",
+      "source": "./",
+      "description": "Direct a short AI animated film with consistent characters: Codex frames, WAN 2.2 on your GPU, HeyGen voices, mix and end card"
+    }
+  ]
+}

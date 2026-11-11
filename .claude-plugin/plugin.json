@@ -1,0 +1,11 @@
+{
+  "name": "2bft-animated-short-film",
+  "displayName": "2BFT AI Animated Short Film Director",
+  "version": "0.1.0",
+  "description": "Claude Code skill that directs and builds a short AI animated film with consistent characters: character sheets, chained Codex frames, WAN 2.2 image-to-video on a local NVIDIA GPU, RIFE, HeyGen voices, mix and end card.",
+  "author": { "name": "2BFT (Two Boys From Town)", "url": "https://2bft.in" },
+  "homepage": "https://github.com/2boysfromtown/ai-animated-short-film-maker-claude-code-skill-consistent-characters-wan-codex",
+  "repository": "https://github.com/2boysfromtown/ai-animated-short-film-maker-claude-code-skill-consistent-characters-wan-codex",
+  "license": "MIT",
+  "keywords": ["ai-animation", "animated-short-film", "consistent-characters", "character-consistency", "wan-2-2", "comfyui", "image-to-video", "codex", "storyboard-to-video", "ai-cartoon", "heygen", "rife", "director"]
+}

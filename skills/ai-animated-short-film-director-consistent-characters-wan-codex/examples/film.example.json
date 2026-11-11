@@ -1,0 +1,109 @@
+{
+  "title": "Aakhri Samosa (The Last Samosa)",
+  "slug": "aakhri-samosa",
+  "aspect": "9:16",
+  "engine": "14b",
+  "style": "2D cel-shaded animated feature film still, clean confident dark ink outlines, flat colour with soft two-tone shading, warm rim light, softly painted background with shallow depth, the exact drawing style of the character sheets; NOT photoreal, NOT a 3D render",
+  "set": "the small 2BFT creator studio at night: a wooden desk in the middle with two chairs facing each other across it, one warm tungsten desk lamp, a dark teal acoustic-foam wall behind with one plain yellow neon tube (no letters), a podcast microphone on a boom arm pushed to the side, a window showing blue city-night bokeh",
+  "light": "warm tungsten lamp key from above the desk, cool blue night fill from the window, soft rim light on hair and shoulders; tense, playful western-duel mood",
+  "palette": "tungsten amber #F2A541, deep teal #12343B, night blue #1B2A49, samosa gold #D9972B, steel grey #B8C0C8",
+  "constraints": "screen direction is fixed for the whole film: Nav is always on screen LEFT facing right, Sujal is always on screen RIGHT facing left; exactly two people, no one else; one samosa only",
+  "motion_suffix": "Smooth fluid hand-drawn 2D animation, consistent character design, the art style does not change.",
+  "cast": [
+    {
+      "id": "nav",
+      "name": "Nav",
+      "sheet": "cast/nav_sheet.png",
+      "look": "man in his late 20s, dark swept-up hair with faded sides, black rectangular sunglasses, thick moustache and short beard, blue-grey shirt with rolled sleeves, gold bracelet on the right wrist, black watch on the left, dark blue jeans"
+    },
+    {
+      "id": "sujal",
+      "name": "Sujal",
+      "sheet": "cast/sujal_sheet.png",
+      "look": "slim young man around 20, wavy dark hair with a side fringe, thin light moustache, big toothy smile, white open short-sleeve shirt with grey-blue leaf print over a white t-shirt, navy trousers, white sneakers"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "dur": 3.5,
+      "seconds": 4,
+      "size": "LS",
+      "cast": [
+        "nav",
+        "sujal"
+      ],
+      "frame": "the standoff begins: Nav and Sujal sit on opposite sides of the desk, both leaning forward on their elbows and staring at one single golden samosa on a small steel plate in the exact centre of the desk, a thin curl of steam rising from it",
+      "framing": "wide master shot, eye level, 24mm lens, symmetrical: desk across the lower third, samosa dead centre under the lamp, Nav in profile on the left, Sujal in profile on the right, the lamp cone of light between them, headroom above for the wall and neon tube",
+      "motion": "The camera slowly pushes in toward the samosa on the desk. Steam curls up from the samosa. Both men lean forward a little more, staring at it; the young man on the right drums his fingers on the desk, the man on the left stays perfectly still."
+    },
+    {
+      "id": "s02",
+      "dur": 2.6,
+      "seconds": 3,
+      "size": "ECU",
+      "cast": [
+        "nav"
+      ],
+      "frame": "Nav's face fills the frame as he pulls his black sunglasses down his nose with one finger and peers over them with narrowed eyes, one eyebrow raised, looking toward screen right",
+      "framing": "extreme close-up from forehead to moustache, slightly low angle, 85mm lens, his face turned three-quarters toward screen right, the wall behind him a soft teal blur with the yellow neon as a bokeh streak",
+      "motion": "Fixed camera, static shot. He slides his sunglasses a little further down his nose with one finger and raises one eyebrow, his eyes narrow. His head stays still and his face does not change. The warm lamp light flickers once."
+    },
+    {
+      "id": "s03",
+      "dur": 2.4,
+      "seconds": 3,
+      "size": "ECU",
+      "cast": [
+        "sujal"
+      ],
+      "frame": "Sujal's face fills the frame, eyes wide and glancing down toward the samosa, a single sweat drop on his temple, lips pressed in a nervous half-grin, looking toward screen left",
+      "framing": "extreme close-up from fringe to chin, slightly high angle (the reverse of the previous shot), 85mm lens, his face turned three-quarters toward screen left, the window's blue city bokeh soft behind him",
+      "motion": "His eyes flick quickly to the left, then back. He gulps, the sweat drop slides down his temple, and a sly grin slowly spreads across his face. The camera pushes in slowly."
+    },
+    {
+      "id": "s04",
+      "dur": 2.4,
+      "seconds": 4,
+      "size": "INSERT",
+      "cast": [],
+      "frame": "the samosa on its steel plate seen from directly above, and two hands creeping toward it across the wooden desk: from the left edge Nav's hand (blue-grey rolled sleeve, gold bracelet), from the right edge Sujal's hand (white leaf-print short sleeve), fingers spread and tense, almost touching the plate",
+      "subject": "Only hands and forearms are visible, no faces. The samosa is a crisp golden triangle with a few crumbs on the plate and a wisp of steam.",
+      "framing": "top-down bird's-eye insert, 50mm lens, the plate dead centre, hands entering from the left and right edges, the round pool of lamp light on the wood, dark vignette at the corners",
+      "motion": "Both hands creep slowly toward the samosa from the left and right, fingers twitching. Steam swirls up toward the camera. The camera slowly pushes down toward the plate.",
+      "in": 0.3
+    },
+    {
+      "id": "s05",
+      "dur": 2.8,
+      "seconds": 4,
+      "size": "LS",
+      "cast": [
+        "nav",
+        "sujal"
+      ],
+      "frame": "the lunge: both men dive across the desk at the same moment, arms stretched out, bodies in mid-air, the steel plate flipping, and the samosa knocked high into the air above them, papers and crumbs flying, Nav's sunglasses bouncing off his nose, Sujal's mouth wide open in a yell",
+      "framing": "dynamic low-angle wide shot from desk level, 18mm lens, slight dutch tilt, the samosa at the top centre of the frame against the dark wall and neon, both bodies forming a V below it, speed lines and motion smear on the arms",
+      "motion": "Fast action. Both men dive forward and crash together over the desk, papers scatter and the plate spins away. The samosa flies up, spinning in the air. The camera tilts up quickly, following the samosa.",
+      "speed": 1.1
+    },
+    {
+      "id": "s06",
+      "dur": 4.7,
+      "seconds": 5,
+      "size": "MS",
+      "cast": [
+        "nav",
+        "sujal"
+      ],
+      "frame": "the truce: both men sit slumped side by side on the floor in front of the desk, hair messy, grinning, each holding one half of the broken samosa up toward the other like a toast, the two halves about to touch, a few papers still drifting down around them",
+      "framing": "medium two-shot, eye level at floor height, 35mm lens, Nav on the left and Sujal on the right, shoulders touching, the desk edge and warm lamp glow behind them, the samosa halves meeting in the centre of the frame",
+      "motion": "They tap the two samosa halves together like a toast and both burst out laughing. The young man on the right takes a big bite; the man on the left nods and smiles. Papers drift down. Gentle handheld drift, the camera slowly pushes in."
+    }
+  ],
+  "endcard": {
+    "dur": 1.6,
+    "title": "AADHA-AADHA.",
+    "sub": "a 2BFT animation  |  drawn by Codex, animated offline"
+  }
+}

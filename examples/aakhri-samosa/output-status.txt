@@ -1,0 +1,9 @@
+Aakhri Samosa (The Last Samosa)  (9:16, 6 shots, 18.4 s planned)
+  cast nav      sheet OK  cast/nav_sheet.png
+  cast sujal    sheet OK  cast/sujal_sheet.png
+  s01  frame OK  clip --   3.5s  LS   the standoff begins: Nav and Sujal sit on opposite sides of the desk, 
+  s02  frame OK  clip --   2.6s  ECU  Nav's face fills the frame as he pulls his black sunglasses down his n
+  s03  frame OK  clip --   2.4s  ECU  Sujal's face fills the frame, eyes wide and glancing down toward the s
+  s04  frame OK  clip --   2.4s  INSERT the samosa on its steel plate seen from directly above, and two hands 
+  s05  frame OK  clip --   2.8s  LS   the lunge: both men dive across the desk at the same moment, arms stre
+  s06  frame OK  clip --   4.7s  MS   the truce: both men sit slumped side by side on the floor in front of 

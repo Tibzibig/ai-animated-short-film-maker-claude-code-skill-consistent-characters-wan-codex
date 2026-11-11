@@ -1,0 +1,19 @@
+# work files, caches, envs, models (anchored to the repo root so skills/ and examples/ are never hidden)
+/.work/
+/_work/
+/.env
+/.venv/
+/venv/
+/models/
+/node_modules/
+__pycache__/
+*.pyc
+# film projects you make with the skill: keep them in their own folders, outside this repo (or ignore them here)
+/films/
+# Codex logs and old frames the tools write next to their output
+*.codex.log
+*.old[0-9]*.png
+# generated outputs of a film project (the shipped example keeps its own frames, so these are anchored to a project folder)
+/examples/*/clips/
+/examples/*/out/
+/examples/*/audio/

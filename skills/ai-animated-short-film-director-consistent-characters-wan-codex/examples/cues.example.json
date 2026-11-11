@@ -1,0 +1,139 @@
+{
+  "duration": 20.0,
+  "lufs": -13,
+  "room_tone_db": -44,
+  "duck_db": 9,
+  "voice": [
+    {
+      "file": "vo/narrator_full.wav",
+      "src": [
+        0.25,
+        0.84
+      ],
+      "at": 0.55,
+      "text": "do dost."
+    },
+    {
+      "file": "vo/narrator_full.wav",
+      "src": [
+        1.16,
+        1.79
+      ],
+      "at": 1.85,
+      "text": "ek samosa."
+    },
+    {
+      "file": "vo/narrator_full.wav",
+      "src": [
+        2.14,
+        3.82
+      ],
+      "at": 3.9,
+      "text": "aaj, dosti ki pariksha hai."
+    },
+    {
+      "file": "vo/narrator_full.wav",
+      "src": [
+        4.04,
+        5.57
+      ],
+      "at": 8.7,
+      "text": "jo pehle haath badhayega..."
+    },
+    {
+      "file": "vo/narrator_full.wav",
+      "src": [
+        5.79,
+        6.5
+      ],
+      "at": 15.7,
+      "text": "sacchi dosti?"
+    },
+    {
+      "file": "vo/narrator_full.wav",
+      "src": [
+        6.8,
+        7.42
+      ],
+      "at": 18.5,
+      "text": "aadha-aadha."
+    }
+  ],
+  "music": [
+    {
+      "file": "music/sneaky_snitch.wav",
+      "src_start": 0.0,
+      "at": 0.0,
+      "end": 10.45,
+      "gain_db": -13,
+      "fade_in": 0.02,
+      "fade_out": 0.06
+    },
+    {
+      "file": "music/sneaky_snitch.wav",
+      "src_start": 42.82,
+      "at": 13.7,
+      "end": 20.0,
+      "gain_db": -12,
+      "fade_in": 0.02,
+      "fade_out": 1.0
+    }
+  ],
+  "sfx": [
+    {
+      "file": "sfx/pop_whoosh_light.wav",
+      "at": 3.42,
+      "gain_db": -10
+    },
+    {
+      "file": "sfx/sweep_fast_small.wav",
+      "at": 5.95,
+      "gain_db": -14
+    },
+    {
+      "file": "sfx/sweep_fast_small.wav",
+      "at": 8.35,
+      "gain_db": -14
+    },
+    {
+      "file": "sfx/riser_synth.wav",
+      "src": [
+        7.75,
+        9.3
+      ],
+      "at": 8.9,
+      "gain_db": -15,
+      "fade_out": 0.03
+    },
+    {
+      "file": "sfx/whoosh_cinematic_fast.wav",
+      "at": 10.7,
+      "gain_db": -5
+    },
+    {
+      "file": "sfx/impact_trailer_epic.wav",
+      "src": [
+        0,
+        2.9
+      ],
+      "at": 10.93,
+      "gain_db": -6,
+      "fade_out": 1.2
+    },
+    {
+      "file": "sfx/whoosh_air.wav",
+      "at": 12.0,
+      "gain_db": -9
+    },
+    {
+      "file": "sfx/pop_hard_click.wav",
+      "at": 14.0,
+      "gain_db": -9
+    },
+    {
+      "file": "sfx/pop_whoosh_light.wav",
+      "at": 18.36,
+      "gain_db": -9
+    }
+  ]
+}

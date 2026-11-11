@@ -1,0 +1,12 @@
+Aakhri Samosa (The Last Samosa) - credits
+
+Music: "Sneaky Snitch" by Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+(Credit line required wherever the film with its music is shown or shared.)
+
+Sound effects: seven effects from Mixkit (https://mixkit.co), Mixkit Sound Effects Free License, https://mixkit.co/license/
+Narrator: HeyGen public voice "Devansh - Expressive & Poetic" (HeyGen free plan).
+Frames: drawn with Codex image generation (OpenAI, ChatGPT login). Animation: WAN 2.2 I2V 14B (Alibaba Wan team, Apache-2.0),
+local on an NVIDIA GPU in ComfyUI. Frame interpolation: RIFE 4.26 (MIT). End-card font: Baloo 2 (SIL OFL 1.1).
+Film, characters, script and sound plan: 2BFT (Two Boys From Town), https://2bft.in

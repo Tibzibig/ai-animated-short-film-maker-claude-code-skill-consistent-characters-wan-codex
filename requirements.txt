@@ -1,0 +1,8 @@
+# film.py, codex_image.py, mix_audio.py:
+pillow
+numpy
+# Also needed (not pip packages):
+#   ffmpeg + ffprobe on PATH
+#   Codex CLI logged in to ChatGPT (npm install -g @openai/codex; codex login) or your own image tool (FILM_IMAGE_CMD)
+#   ComfyUI + ComfyUI-GGUF + WAN 2.2 model files for the animate step: skills/ai-animated-short-film-director-consistent-characters-wan-codex/references/install-wan-comfyui.md
+# interpolate.py (RIFE) runs with ComfyUI's own Python (python_embeded on the portable build), which already has torch and numpy.
