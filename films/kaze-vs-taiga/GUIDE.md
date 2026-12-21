@@ -1,6 +1,6 @@
 # Kaze vs Taiga, épisode 1 : « Le duel sans vainqueur »
 
-Épisode d'anime de 16:9, d'environ 38 s : 12 plans de 2 à 3,6 s, plus 2 s de carton de fin.
+Épisode d'anime de 16:9, d'environ 41 s : 12 séquences animées de 2 à 5 s, plus 2 s de carton de fin, avec voix et bruitages.
 Il y a deux rivaux, trois paliers de puissance chacun, trois échanges, des dialogues, et le combat finit sur un match nul.
 
 > **Personnages originaux.** Kaze, Taiga et le village de Kasumizato sont des créations originales : designs,
@@ -53,6 +53,43 @@ Tout cela est aussi rangé dans `film.json`, dans les champs `dialogue`, `sfx` e
 - **Image d'ancrage :** chaque image s'appuie sur le plan 1 (décor et lumière) et sur les plans juste avant.
 - **Égalité :** l'égalité se voit à l'image (contre croisé parfaitement symétrique, même bleu sur la joue) et s'entend au dialogue.
 
+## Le flux de production : 12 séquences vidéo, pas 12 images
+Chaque plan devient une **vraie séquence animée**. L'image fixe ne sert que de **première image** au générateur vidéo :
+c'est elle qui verrouille le visage, la tenue, le palier de puissance et le décor avant que tout se mette à bouger.
+
+| # | Étape | Outil | Résultat | Coût |
+|---|---|---|---|---|
+| 1 | Fiches de personnages | `film.py cast` (Codex) | 4 fiches dans `cast/` | 4 images sur ton quota ChatGPT (**autorisé**) |
+| 2 | Première image de chaque plan | `film.py frame` (Codex) | `frames/s01..s12.png` | 12 images sur ton quota ChatGPT (**à autoriser**) |
+| 3 | Animation de chaque plan (mouvements, transformations, coups, expressions) | **A : WAN 2.2 local** (`film.py animate`) ou **B : Kling ou un autre générateur cloud** (`video_jobs.py`) | `clips/s01..s12.mp4`, des séquences de 3 à 5 s | A : gratuit (ton GPU) ; B : crédits Kling (**à autoriser**) |
+| 4 | Dialogues en français, voix, effets, musique | enregistrement ou TTS, puis `mix_audio.py` | `audio/mix.wav` | gratuit avec ta voix et des sons libres |
+| 5 | Montage final | `film.py assemble` | `out/kaze-vs-taiga-ep1.mp4` (1920x1080, 24 i/s, avec le son) | gratuit |
+
+### Étape 3, option A : WAN 2.2 sur ton GPU (gratuit, déjà intégré)
+`python -I SK/scripts/film.py F animate` génère les 12 séquences l'une après l'autre (environ 2 à 3 min par plan),
+interpole à 24 i/s avec RIFE et range le tout dans `clips/`. Ensuite, `clipsheet` sort une planche de contrôle.
+
+### Étape 3, option B : Kling (ou un autre générateur image-vers-vidéo)
+1. `python -I SK/scripts/video_jobs.py F` écrit `out/video_jobs.md` et `out/video_jobs.json`. Pour chaque plan, tu y trouves
+   l'image de départ, le prompt de mouvement, un prompt négatif, la durée à demander (5 s) et le nom du fichier à enregistrer.
+   Ce script n'appelle aucun service et ne dépense rien.
+2. Dans Kling, choisis le mode image-vers-vidéo, mets `frames/sNN.png` comme image de départ, colle le prompt et choisis 16:9 et 5 s.
+3. Enregistre le résultat sous `clips/sNN.mp4`. **Regarde chaque séquence avant de lancer la suivante.**
+4. `film.py assemble` découpe (`in`, `dur`), accélère (`speed`), redimensionne et ramène chaque séquence à 24 i/s, quelle que soit sa source.
+
+Les deux options se mélangent : tu peux faire les plans calmes avec WAN, gratuitement, et les plans de combat (s04, s07, s10) avec Kling.
+Kling est payant à la séquence (12 séquences de 5 s = 60 s demandées), sauf crédits gratuits selon l'offre du moment.
+Un connecteur vidéo cloud (SYZEL, qui propose Kling) est disponible dans cette session, mais il dépense des crédits :
+**je ne lancerai rien sans ton autorisation**, séquence par séquence ou avec un budget total annoncé à l'avance.
+
+### Étape 4 : le son
+- `audio/script-voix.md` donne les 12 répliques en français. Pour chacune : le nom du fichier, la seconde où elle commence et sa durée maximale.
+- `audio/cues.plan.json` est le plan de mixage complet : voix, un effet par plan, et une musique coupée juste avant le coup final puis revenue sur s12.
+  Mets tes fichiers dans `audio/vo/`, `audio/sfx/` et `audio/music/`, renomme le plan en `audio/cues.json`, puis lance
+  `python -I SK/scripts/mix_audio.py films/kaze-vs-taiga`, et enfin `assemble`.
+- Pour les voix : ta voix, des amis consentants, ou une voix de synthèse stock (HeyGen free, ElevenLabs…). Jamais le clone d'un doubleur.
+- Effets et musique : uniquement des banques libres de droits, à créditer (voir `CREDITS.md`).
+
 ## Le budget (avant de dépenser quoi que ce soit)
 - **Images : 16** (4 fiches + 12 plans). Elles passent par le Codex CLI connecté à ton compte ChatGPT et prennent
   sur le quota d'images inclus dans ton abonnement (environ 110 par 24 h avec Plus, selon notre usage). Ce n'est pas
@@ -88,7 +125,7 @@ Regarde-la (visages, tenues, gauche/droite, mains, aucun texte) avant de lancer 
 Pour refaire un plan : `frame --only s04`. Si la commande sort avec le **code 4**, le quota est atteint : arrête et reprends le lendemain.
 À la fin, `sheet` produit `out/frames_sheet.jpg` avec les 12 images côte à côte.
 
-## Étape 5 : animer (gratuit, sur ton GPU)
+## Étape 5 : animer (voir « Étape 3, option A ou B » plus haut)
 `python -I SK/scripts/film.py F animate` (lance-le en arrière-plan, compte environ 35 min), puis `clipsheet` pour vérifier.
 Pour un plan raté : corrige d'abord le prompt `motion` (voir le tableau « Failure -> fix » dans `director.md`), puis
 `animate --only s09 --force`.

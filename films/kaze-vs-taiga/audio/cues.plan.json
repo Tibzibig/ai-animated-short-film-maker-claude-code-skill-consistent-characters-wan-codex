@@ -1,0 +1,177 @@
+{
+  "duration": 40.8,
+  "lufs": -14,
+  "room_tone_db": -46,
+  "duck_db": 8,
+  "voice": [
+    {
+      "file": "vo/s02_1_kaze.wav",
+      "at": 3.85,
+      "gain_db": 0,
+      "text": "Ça fait des années que j'attends ce jour."
+    },
+    {
+      "file": "vo/s03_1_taiga.wav",
+      "at": 6.65,
+      "gain_db": 0,
+      "text": "Alors ne me déçois pas !"
+    },
+    {
+      "file": "vo/s04_1_kaze.wav",
+      "at": 9.45,
+      "gain_db": 0,
+      "text": "(cris d'effort) Haaa !"
+    },
+    {
+      "file": "vo/s05_1_kaze.wav",
+      "at": 12.65,
+      "gain_db": 0,
+      "text": "Deuxième palier… Ailes du vent !"
+    },
+    {
+      "file": "vo/s06_1_taiga.wav",
+      "at": 15.85,
+      "gain_db": 0,
+      "text": "Enfin ! Ça devient intéressant !"
+    },
+    {
+      "file": "vo/s08_1_kaze.wav",
+      "at": 22.45,
+      "gain_db": 0,
+      "text": "Dernier palier. Voici tout ce que j'ai."
+    },
+    {
+      "file": "vo/s09_1_taiga.wav",
+      "at": 25.25,
+      "gain_db": 0,
+      "text": "Moi aussi !!"
+    },
+    {
+      "file": "vo/s10_1_kaze.wav",
+      "at": 28.05,
+      "gain_db": 0,
+      "text": "Lance du Faucon !"
+    },
+    {
+      "file": "vo/s10_2_taiga.wav",
+      "at": 28.1,
+      "gain_db": 0,
+      "text": "Poing du Volcan !"
+    },
+    {
+      "file": "vo/s12_1_taiga.wav",
+      "at": 34.1,
+      "gain_db": 0,
+      "text": "… Match nul ?"
+    },
+    {
+      "file": "vo/s12_2_kaze.wav",
+      "at": 35.4,
+      "gain_db": 0,
+      "text": "Match nul. La prochaine fois, je gagne."
+    },
+    {
+      "file": "vo/s12_3_taiga.wav",
+      "at": 38.3,
+      "gain_db": 0,
+      "text": "(rire) Compte là-dessus."
+    }
+  ],
+  "music": [
+    {
+      "file": "music/theme.wav",
+      "src_start": 0.0,
+      "at": 0.0,
+      "end": 24.5,
+      "gain_db": -14,
+      "fade_in": 0.5,
+      "fade_out": 0.1,
+      "text": "musique coupée juste avant s10 (silence avant le coup final)"
+    },
+    {
+      "file": "music/theme.wav",
+      "src_start": 30.0,
+      "at": 33.8,
+      "end": 40.8,
+      "gain_db": -14,
+      "fade_in": 1.0,
+      "fade_out": 1.5,
+      "text": "retour de la musique sur s12 et le carton"
+    }
+  ],
+  "sfx": [
+    {
+      "file": "sfx/s01.wav",
+      "at": 0,
+      "gain_db": -8,
+      "text": "wind gusts, lantern strings creaking, distant waterfall roar, one low temple bell"
+    },
+    {
+      "file": "sfx/s02.wav",
+      "at": 3.6,
+      "gain_db": -8,
+      "text": "rising wind whistle around his arm"
+    },
+    {
+      "file": "sfx/s03.wav",
+      "at": 6.4,
+      "gain_db": -8,
+      "text": "knuckle crack, ember crackle, sparks fizz"
+    },
+    {
+      "file": "sfx/s04.wav",
+      "at": 9.2,
+      "gain_db": -8,
+      "text": "whoosh in, heavy metal-and-flesh impact, tiles shattering, shockwave boom"
+    },
+    {
+      "file": "sfx/s05.wav",
+      "at": 12.4,
+      "gain_db": -8,
+      "text": "deep wind roar swelling, wing beat whump"
+    },
+    {
+      "file": "sfx/s06.wav",
+      "at": 15.6,
+      "gain_db": -8,
+      "text": "lava rumble, steam hiss, fire whoosh"
+    },
+    {
+      "file": "sfx/s07.wav",
+      "at": 18.8,
+      "gain_db": -8,
+      "text": "two kiai shouts, bone-crack impact, wood splintering, ember burst"
+    },
+    {
+      "file": "sfx/s08.wav",
+      "at": 22.2,
+      "gain_db": -8,
+      "text": "high hawk screech blended into wind, deep sub-bass hum"
+    },
+    {
+      "file": "sfx/s09.wav",
+      "at": 25.0,
+      "gain_db": -8,
+      "text": "volcanic roar, rock grinding, fire bursts"
+    },
+    {
+      "file": "sfx/s10.wav",
+      "at": 27.8,
+      "gain_db": -8,
+      "text": "both attack names shouted over each other, then a half second of silence, then a huge double impact"
+    },
+    {
+      "file": "sfx/s11.wav",
+      "at": 31.2,
+      "gain_db": -8,
+      "text": "low rumble rising, glass-like shatter, long wind tail fading to silence"
+    },
+    {
+      "file": "sfx/s12.wav",
+      "at": 33.8,
+      "gain_db": -8,
+      "text": "crackling embers, soft wind, both laughing, gentle music returns"
+    }
+  ],
+  "_note": "Plan de mixage. Mets les fichiers audio aux chemins indiqués, puis renomme ce fichier en cues.json et lance mix_audio.py. Les champs 'text' sont des notes."
+}
