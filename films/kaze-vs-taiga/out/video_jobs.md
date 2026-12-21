@@ -21,7 +21,7 @@ morphing face, changing character design, extra limbs, extra fingers, deformed h
 
 Prompt:
 ```
-Fixed camera, static shot. He speaks a short line, his mouth moving, then his grin widens. The teal wind ribbons spiral faster around his forearm, his scarf and hair whip in the wind. His head stays still and his face does not change. Smooth fluid hand-drawn 2D Japanese anime animation, consistent character design, the art style does not change.
+Fixed camera, static shot. He speaks a short line, his mouth moving, then his grin widens with stubborn confidence. The teal wind ribbons spiral faster around his pointing forearm, his scarf and hair whip in the wind. His head stays still and his face does not change. Smooth fluid hand-drawn 2D Japanese anime animation, consistent character design, the art style does not change.
 ```
 Negative prompt:
 ```
@@ -34,7 +34,7 @@ morphing face, changing character design, extra limbs, extra fingers, deformed h
 
 Prompt:
 ```
-Fixed camera, static shot. He speaks a short line, his mouth moving, and presses his fist into his palm; orange sparks burst from his hand wraps and drift upward. His ponytail flutters. His head stays still and his face does not change. Smooth fluid hand-drawn 2D Japanese anime animation, consistent character design, the art style does not change.
+Fixed camera, static shot. He speaks a short line, his mouth moving, laughing, and bows his head slightly over the salute; orange sparks burst from his hand wraps and drift upward. His ponytail flutters. His head stays still and his face does not change. Smooth fluid hand-drawn 2D Japanese anime animation, consistent character design, the art style does not change.
 ```
 Negative prompt:
 ```
@@ -47,7 +47,7 @@ morphing face, changing character design, extra limbs, extra fingers, deformed h
 
 Prompt:
 ```
-A shockwave ring of wind and sparks bursts outward from the impact, roof tiles fly. Both fighters are pushed apart quickly, the one on the left spinning back to the left and the one on the right flipping back to the right, clothes and hair snapping. Handheld camera shake on the hit. Smooth fluid hand-drawn 2D Japanese anime animation, consistent character design, the art style does not change.
+Taiga's parry redirects the kick and his counter-punch lands on the crossed steel forearm guards: a shockwave ring of wind and sparks bursts outward, roof tiles fly. Kaze is knocked back quickly to the left, spinning, and Taiga drifts back to the right smiling. Handheld camera shake on the hit. Smooth fluid hand-drawn 2D Japanese anime animation, consistent character design, the art style does not change.
 ```
 Negative prompt:
 ```
@@ -60,7 +60,7 @@ morphing face, changing character design, extra limbs, extra fingers, deformed h
 
 Prompt:
 ```
-The two wind wings spread wide and beat once, blowing mist and dust away from him; his scarf rises and glows; small debris swirls around him. He rises slowly from his knee. The camera slowly pushes in. Smooth fluid hand-drawn 2D Japanese anime animation, consistent character design, the art style does not change.
+He pushes himself back up to his feet with a stubborn grin as the two wind wings spread wide and beat once, blowing mist and dust away from him; his scarf rises and glows; small debris swirls around him. The camera slowly pushes in. Smooth fluid hand-drawn 2D Japanese anime animation, consistent character design, the art style does not change.
 ```
 Negative prompt:
 ```
@@ -73,7 +73,7 @@ morphing face, changing character design, extra limbs, extra fingers, deformed h
 
 Prompt:
 ```
-The magma cracks glow brighter and spread higher up his arms, his burning ponytail flickers, steam and embers rise around him, the stones under his feet glow red. He clenches both fists. Fixed camera. Smooth fluid hand-drawn 2D Japanese anime animation, consistent character design, the art style does not change.
+He laughs and sinks into his stance; the magma cracks glow brighter and spread higher up his arms, his burning ponytail flickers, steam and embers rise around him, the stones under his feet glow red. Fixed camera. Smooth fluid hand-drawn 2D Japanese anime animation, consistent character design, the art style does not change.
 ```
 Negative prompt:
 ```
@@ -86,7 +86,7 @@ morphing face, changing character design, extra limbs, extra fingers, deformed h
 
 Prompt:
 ```
-The knee and the shin collide quickly; a burst of teal wind and orange embers explodes between them, bark and leaves scatter, both bodies recoil. Handheld camera shake on the hit. Smooth fluid hand-drawn 2D Japanese anime animation, consistent character design, the art style does not change.
+The lantern string whips past Taiga's face; he ducks under it laughing and his shin meets Kaze's diving knee: a burst of teal wind and orange embers explodes between them, lanterns, bark and leaves scatter, both bodies recoil. Handheld camera shake on the hit. Smooth fluid hand-drawn 2D Japanese anime animation, consistent character design, the art style does not change.
 ```
 Negative prompt:
 ```
@@ -112,7 +112,7 @@ morphing face, changing character design, extra limbs, extra fingers, deformed h
 
 Prompt:
 ```
-Fixed camera, static shot. He roars, embers and heat haze pour upward around him, the obsidian shards behind him orbit slowly, the magma cracks pulse brighter. His head stays still and his face does not change. Smooth fluid hand-drawn 2D Japanese anime animation, consistent character design, the art style does not change.
+Fixed camera, static shot. He laughs out loud with joy, embers and heat haze pour upward around him, the obsidian shards behind him orbit slowly, the magma cracks pulse brighter. His head stays still and his face does not change. Smooth fluid hand-drawn 2D Japanese anime animation, consistent character design, the art style does not change.
 ```
 Negative prompt:
 ```

@@ -19,6 +19,7 @@ Il y a deux rivaux, trois paliers de puissance chacun, trois échanges, des dial
 | | Kaze, ninja du vent (toujours à GAUCHE) | Taiga, artiste martial du feu (toujours à DROITE) |
 |---|---|---|
 | Silhouette | mince ; cheveux sarcelle avec une mèche ; cicatrice blanche sur le nez ; très longue écharpe blanche ; protège-bras en acier | carré d'épaules ; queue de cheval cramoisie ; dent ébréchée ; gi blanc sans manches avec bandes rouges aux mains |
+| Inspiration (caractère, pas apparence) | détermination sans faille, se relève toujours en souriant ; énergie débordante ; combat créatif et imprévisible (se sert du vent, des lanternes, de son écharpe) ; progresse pour rattraper son rival | adore se battre, rit quand l'adversaire devient plus fort ; optimiste et loyal ; arts martiaux précis (garde, parades main ouverte, contres au dernier instant) ; s'adapte aux ruses de l'autre |
 | Couleur signature | sarcelle et cyan (vent) | orange magma et noir obsidienne |
 | Palier 1 | **Lames de vent** : rubans de vent autour des avant-bras, yeux sarcelle | **Poings de braise** : bandes qui fument, étincelles |
 | Palier 2 | **Ailes du vent** : deux ailes de vent dans le dos, l'écharpe brille | **Cœur de lave** : fissures de magma sur les bras, la queue de cheval prend feu |
@@ -31,17 +32,17 @@ Il n'y a ni bandeau, ni emblème de clan, ni visage sculpté sur les falaises.
 | Plan | Taille | Action | Palier | Dialogue | Sons |
 |---|---|---|---|---|---|
 | s01 | très large | face-à-face sur les toits, le vent se lève | 0 | - | vent, lanternes, cloche |
-| s02 | MCU | Kaze sourit, vent autour du bras | K1 | Kaze : « Ça fait des années que j'attends ce jour. » | sifflement de vent |
-| s03 | MCU | Taiga rit, poing dans la paume, étincelles | T1 | Taiga : « Alors ne me déçois pas ! » | craquement, braises |
-| s04 | large | **Round 1** en plein vol : coup de poing de braise contre garde de vent | 1 / 1 | cris d'effort | impact, tuiles, onde de choc |
-| s05 | moyen | Kaze glisse sur le pont, ses ailes s'ouvrent | **K2** | « Deuxième palier… Ailes du vent ! » | grondement, battement d'ailes |
-| s06 | moyen | Taiga s'embrase, les pavés fument | **T2** | « Enfin ! Ça devient intéressant ! » | lave, vapeur |
-| s07 | large, cadre penché | **Round 2** autour du cèdre : genou contre tibia | 2 / 2 | - | kiai, écorce qui éclate |
-| s08 | gros plan | Kaze en Faucon-Tempête | **K3** | « Dernier palier. Voici tout ce que j'ai. » | cri de faucon, basse |
-| s09 | gros plan | Taiga en Volcan d'obsidienne | **T3** | « Moi aussi !! » | rugissement volcanique |
+| s02 | MCU | Kaze sourit, vent autour du bras | K1 | Kaze : « Cette fois, c'est moi qui te rattrape ! » | sifflement de vent |
+| s03 | MCU | Taiga rit, salut martial poing dans la paume, étincelles | T1 | Taiga : « Génial ! Montre-moi tout ce que tu as appris ! » | craquement, braises |
+| s04 | large | **Round 1** en plein vol : coup de pied tournoyant de Kaze, parade main ouverte et contre de Taiga | 1 / 1 | cris d'effort | impact, tuiles, onde de choc |
+| s05 | moyen | Kaze, sonné, se relève en souriant ; ses ailes s'ouvrent | **K2** | « Pas encore fini ! Deuxième palier… Ailes du vent ! » | grondement, battement d'ailes |
+| s06 | moyen | Taiga rit, se met en garde et s'embrase | **T2** | « Ha ha ! Tu es devenu fort ! Moi aussi, je monte d'un cran ! » | lave, vapeur |
+| s07 | large, cadre penché | **Round 2** autour du cèdre : Kaze fouette une guirlande de lanternes pour masquer son attaque, Taiga lit la ruse et contre au tibia | 2 / 2 | - | kiai, écorce qui éclate |
+| s08 | gros plan | Kaze en Faucon-Tempête | **K3** | « Je ne suis plus celui qui te courait après. » | cri de faucon, basse |
+| s09 | gros plan | Taiga en Volcan d'obsidienne | **T3** | « C'est ça ! C'est ce combat-là que j'attendais ! » | rugissement volcanique |
 | s10 | large, profil | **Coup final** : double contre croisé simultané, chaque poing touche la joue de l'autre | 3 / 3 | « Lance du Faucon ! » et « Poing du Volcan ! » en même temps | ½ s de silence, puis double impact |
 | s11 | très large | dôme de lumière mi-sarcelle mi-orange au-dessus du village | - | - | grondement, puis silence |
-| s12 | moyen, à deux | revenus à la normale, dos à dos, même bleu sur la joue, ils se tapent le poing | 0 | « … Match nul ? » / « Match nul. La prochaine fois, je gagne. » / « Compte là-dessus. » | braises, rires, musique |
+| s12 | moyen, à deux | revenus à la normale, dos à dos, même bleu sur la joue, ils se tapent le poing | 0 | « … Match nul ? » / « Match nul. La prochaine fois, je gagne. » / « J'ai hâte ! » | braises, rires, musique |
 | fin | carton | « MATCH NUL. » | | | |
 
 Tout cela est aussi rangé dans `film.json`, dans les champs `dialogue`, `sfx` et `tiers`. `film.py` ignore ces champs : ils servent au montage son.

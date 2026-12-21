@@ -7,39 +7,53 @@
   "set": "Kasumizato, an original mountain ninja village at dusk, empty because it was evacuated: terraced dark-blue tiled rooftops stepping down a steep valley, a tall white waterfall at the back, a giant ancient cedar tree rising from the central stone plaza, a long red-lacquered wooden bridge crossing the river below the plaza, rows of round white paper lanterns glowing on strings between the roofs, mist drifting from the waterfall",
   "light": "low amber dusk key from screen left, cool blue-grey mist fill from the waterfall, warm lantern glow points, strong rim light on hair; tense, epic rival-duel mood; Kaze's powers add teal light, Taiga's powers add orange magma light",
   "palette": "wind teal #19C3B0, pale wind cyan #BFF6EE, magma orange #FF6A1A, ember red #C7281E, obsidian black #15121A, dusk amber #E8A33D, mist blue-grey #6F8597, lantern white #F6EFE0",
-  "constraints": "screen direction is fixed for the whole film: Kaze is always on screen LEFT facing right, Taiga is always on screen RIGHT facing left; exactly two fighters and no other people anywhere; no weapons except Kaze's steel forearm guards; no headbands, no forehead protectors, no clan symbols or emblems, no carved faces on the cliffs; nobody wins, nobody is badly hurt",
+  "constraints": "screen direction is fixed for the whole film: Kaze is always on screen LEFT facing right, Taiga is always on screen RIGHT facing left; exactly two fighters and no other people anywhere; no weapons except Kaze's steel forearm guards; no headbands, no forehead protectors, no clan symbols or emblems, no carved faces on the cliffs; nobody wins, nobody is badly hurt; no energy beams fired from cupped hands, no glowing energy balls held in the palm, no duplicates or clones of a fighter",
   "motion_suffix": "Smooth fluid hand-drawn 2D Japanese anime animation, consistent character design, the art style does not change.",
   "cast": [
     {
       "id": "kaze",
       "name": "Kaze",
       "sheet": "cast/kaze_sheet.png",
-      "look": "wiry teenage wind ninja around 16, messy short teal hair with one long strand over the forehead, sharp amber eyes, a thin white scar across the bridge of the nose, a very long white scarf with frayed ends, sleeveless charcoal-grey wrap tunic with a teal sash tied in a knot on the left hip, black fitted trousers wrapped with white cloth at the shins, dull steel forearm guards engraved with simple straight lines, split-toe black tabi boots"
+      "look": "wiry teenage wind ninja around 16, self-taught underdog: messy short teal hair with one long strand over the forehead, bright stubborn amber eyes, a lopsided determined grin, a thin white scar across the bridge of the nose, a very long white scarf with frayed ends, a patched sleeveless charcoal-grey wrap tunic with a teal sash tied in a knot on the left hip, black fitted trousers wrapped with white cloth at the shins, scuffed steel forearm guards over taped knuckles, split-toe black tabi boots",
+      "spirit": "Unstoppable determination: always gets back up, grins when hurt. Restless energy. Fights creatively and unpredictably: uses the wind and whatever is around him (lantern strings, roof tiles, his scarf) to trick the opponent. Grows stronger at every tier because he refuses to fall behind his rival."
     },
     {
       "id": "kaze_final",
       "name": "Kaze (final form: Storm Hawk)",
       "sheet": "cast/kaze_final_sheet.png",
-      "photos": ["cast/kaze_sheet.png"],
+      "photos": [
+        "cast/kaze_sheet.png"
+      ],
       "look": "the same Kaze, same face, same scar, same clothes, in his final form, the Storm Hawk: a sleek visor of compressed white-teal wind shaped like a hawk's head covers his brow, his teal hair streams straight back, his eyes glow pure white-teal, four huge translucent teal wings made of swirling wind spread from his back, his white scarf has become a long glowing teal ribbon of wind trailing behind him, thin bright teal wind lines spiral around his arms and legs"
     },
     {
       "id": "taiga",
       "name": "Taiga",
       "sheet": "cast/taiga_sheet.png",
-      "look": "broad-shouldered young martial artist around 19, wild crimson hair tied in a thick high ponytail, thick dark eyebrows, big confident grin with one chipped tooth, a sleeveless white training gi with red trim and a torn rolled hem, black belt tied twice, red cloth wraps on both hands and forearms, loose charcoal trousers, bare feet"
+      "look": "broad-shouldered young martial artist around 19, warm open face with an easy cheerful grin and one chipped tooth, wild crimson hair tied in a thick high ponytail, thick dark eyebrows, relaxed loose-shouldered stance of a trained fighter, a sleeveless white training gi with red trim and a torn rolled hem, black belt tied twice, red cloth wraps on both hands and forearms, loose charcoal trousers, bare feet",
+      "spirit": "Pure joy of fighting: laughs and gets excited when the opponent gets stronger. Optimistic and generous, never cruel. Precise classical martial arts: clean stances, open-palm parries, footwork, counters at the last instant; studies and adapts to the opponent's tricks. Rises tier by tier because he wants the best possible fight."
     },
     {
       "id": "taiga_final",
       "name": "Taiga (final form: Obsidian Volcano)",
       "sheet": "cast/taiga_final_sheet.png",
-      "photos": ["cast/taiga_sheet.png"],
+      "photos": [
+        "cast/taiga_sheet.png"
+      ],
       "look": "the same Taiga, same face, same chipped tooth, same clothes, in his final form, the Obsidian Volcano: jagged black volcanic-rock armour plates have grown over his forearms, shoulders and shins with glowing orange magma seams between the plates, his skin shows glowing magma crack lines on the chest and neck, his crimson ponytail burns as a real flame, his eyes glow molten orange, a half-ring of floating black obsidian shards hovers behind his shoulders, heat haze and rising embers around him"
     }
   ],
   "tiers": {
-    "kaze": ["1 Wind Blades: thin teal wind ribbons spiral around his forearms, his eyes glow teal", "2 Wind Wings: two translucent teal wings of swirling wind open on his back, his scarf rises and glows", "3 Storm Hawk (sheet kaze_final)"],
-    "taiga": ["1 Ember Fists: his red hand wraps smoulder and shed orange sparks", "2 Lava Heart: glowing orange magma cracks spread over his arms, his ponytail catches fire, steam rises", "3 Obsidian Volcano (sheet taiga_final)"]
+    "kaze": [
+      "1 Wind Blades: thin teal wind ribbons spiral around his forearms, his eyes glow teal",
+      "2 Wind Wings: two translucent teal wings of swirling wind open on his back, his scarf rises and glows",
+      "3 Storm Hawk (sheet kaze_final)"
+    ],
+    "taiga": [
+      "1 Ember Fists: his red hand wraps smoulder and shed orange sparks",
+      "2 Lava Heart: glowing orange magma cracks spread over his arms, his ponytail catches fire, steam rises",
+      "3 Obsidian Volcano (sheet taiga_final)"
+    ]
   },
   "shots": [
     {
@@ -47,7 +61,10 @@
       "dur": 3.6,
       "seconds": 4,
       "size": "ELS",
-      "cast": ["kaze", "taiga"],
+      "cast": [
+        "kaze",
+        "taiga"
+      ],
       "frame": "the duel begins: Kaze crouches on the ridge of a rooftop on the left side of the valley and Taiga stands with arms crossed on a rooftop on the right side, facing each other across the central plaza with the giant cedar between them, Kaze's long scarf and Taiga's ponytail already whipping in the wind, lanterns swinging",
       "framing": "extreme wide establishing shot, slightly high angle, 24mm lens, the giant cedar and the waterfall in the centre, Kaze small on the left third, Taiga small on the right third, the terraced roofs leading the eye inward",
       "motion": "Wind sweeps through the village: the scarf on the left and the ponytail on the right whip sideways, the paper lanterns swing on their strings, mist rolls from the waterfall, cedar branches sway. Both fighters stay still and stare at each other. The camera slowly pushes in.",
@@ -59,11 +76,18 @@
       "dur": 2.8,
       "seconds": 3,
       "size": "MCU",
-      "cast": ["kaze"],
-      "frame": "Kaze grins with one eyebrow raised and his mouth open mid-word, teal wind ribbons starting to spiral around his raised right forearm (power tier 1), eyes glowing faint teal, looking toward screen right",
+      "cast": [
+        "kaze"
+      ],
+      "frame": "Kaze grins with fierce determination, eyes burning, and points his taped fist straight at his rival in a challenge, his mouth open mid-word, thin teal wind ribbons starting to spiral around his raised forearm (power tier 1), eyes glowing faint teal, looking toward screen right",
       "framing": "medium close-up from the chest up, eye level, 85mm lens, his face three-quarters toward screen right, glowing lanterns as soft bokeh behind him",
-      "motion": "Fixed camera, static shot. He speaks a short line, his mouth moving, then his grin widens. The teal wind ribbons spiral faster around his forearm, his scarf and hair whip in the wind. His head stays still and his face does not change.",
-      "dialogue": [{"who": "Kaze", "line": "Ça fait des années que j'attends ce jour."}],
+      "motion": "Fixed camera, static shot. He speaks a short line, his mouth moving, then his grin widens with stubborn confidence. The teal wind ribbons spiral faster around his pointing forearm, his scarf and hair whip in the wind. His head stays still and his face does not change.",
+      "dialogue": [
+        {
+          "who": "Kaze",
+          "line": "Cette fois, c'est moi qui te rattrape !"
+        }
+      ],
       "sfx": "rising wind whistle around his arm"
     },
     {
@@ -71,11 +95,18 @@
       "dur": 2.8,
       "seconds": 3,
       "size": "MCU",
-      "cast": ["taiga"],
-      "frame": "Taiga laughs with his mouth open, showing his chipped tooth, and punches his right fist into his left palm, his red hand wraps smouldering and shedding orange sparks (power tier 1), eyes locked toward screen left",
+      "cast": [
+        "taiga"
+      ],
+      "frame": "Taiga laughs with pure joy, eyes shining with excitement, and gives a calm martial salute with his right fist pressed into his open left palm, his red hand wraps smouldering and shedding orange sparks (power tier 1), his body relaxed in a balanced fighting stance, looking toward screen left",
       "framing": "medium close-up from the chest up, slightly low angle (the reverse of the previous shot), 85mm lens, his face three-quarters toward screen left, the misty waterfall soft behind him",
-      "motion": "Fixed camera, static shot. He speaks a short line, his mouth moving, and presses his fist into his palm; orange sparks burst from his hand wraps and drift upward. His ponytail flutters. His head stays still and his face does not change.",
-      "dialogue": [{"who": "Taiga", "line": "Alors ne me déçois pas !"}],
+      "motion": "Fixed camera, static shot. He speaks a short line, his mouth moving, laughing, and bows his head slightly over the salute; orange sparks burst from his hand wraps and drift upward. His ponytail flutters. His head stays still and his face does not change.",
+      "dialogue": [
+        {
+          "who": "Taiga",
+          "line": "Génial ! Montre-moi tout ce que tu as appris !"
+        }
+      ],
       "sfx": "knuckle crack, ember crackle, sparks fizz"
     },
     {
@@ -83,12 +114,20 @@
       "dur": 3.2,
       "seconds": 4,
       "size": "LS",
-      "cast": ["kaze", "taiga"],
-      "frame": "round one, mid-air above the plaza: Taiga flying in from the right throws a sparking ember punch, Kaze flying in from the left twists sideways under it and blocks with his crossed steel forearm guards wrapped in teal wind ribbons, a bright impact flash between them, roof tiles exploding upward below",
+      "cast": [
+        "kaze",
+        "taiga"
+      ],
+      "frame": "round one, mid-air above the plaza: Kaze flying in from the left throws a wild spinning kick wrapped in teal wind ribbons, Taiga flying in from the right calmly deflects it with a precise open-palm parry of his sparking left hand while his right fist is already counter-punching toward Kaze's guard, a bright impact flash between them, roof tiles exploding upward below",
       "framing": "full-body wide action shot, low angle, 24mm lens, the two fighters locked in the centre of the frame, dynamic foreshortening, speed lines radiating from the impact, the cedar crown and lantern strings behind them",
-      "motion": "A shockwave ring of wind and sparks bursts outward from the impact, roof tiles fly. Both fighters are pushed apart quickly, the one on the left spinning back to the left and the one on the right flipping back to the right, clothes and hair snapping. Handheld camera shake on the hit.",
+      "motion": "Taiga's parry redirects the kick and his counter-punch lands on the crossed steel forearm guards: a shockwave ring of wind and sparks bursts outward, roof tiles fly. Kaze is knocked back quickly to the left, spinning, and Taiga drifts back to the right smiling. Handheld camera shake on the hit.",
       "speed": 1.3,
-      "dialogue": [{"who": "Kaze + Taiga", "line": "(cris d'effort) Haaa !"}],
+      "dialogue": [
+        {
+          "who": "Kaze + Taiga",
+          "line": "(cris d'effort) Haaa !"
+        }
+      ],
       "sfx": "whoosh in, heavy metal-and-flesh impact, tiles shattering, shockwave boom"
     },
     {
@@ -96,11 +135,18 @@
       "dur": 3.2,
       "seconds": 4,
       "size": "MS",
-      "cast": ["kaze"],
-      "frame": "Kaze slides backwards on one knee along the red bridge, wiping his cheek with his thumb, as power tier 2 erupts: two translucent teal wings of swirling wind are bursting open from his back, his scarf lifting and glowing, eyes glowing teal, a determined smile",
+      "cast": [
+        "kaze"
+      ],
+      "frame": "Kaze slides backwards on one knee along the red bridge, bruised and wiping his lip with his thumb, grinning stubbornly instead of giving up, as power tier 2 erupts: two translucent teal wings of swirling wind are bursting open from his back, his scarf lifting and glowing, eyes glowing teal",
       "framing": "medium shot from the knees up, low angle, 35mm lens, Kaze on the left third facing right, the bridge rail leading to the right, open space in front of him",
-      "motion": "The two wind wings spread wide and beat once, blowing mist and dust away from him; his scarf rises and glows; small debris swirls around him. He rises slowly from his knee. The camera slowly pushes in.",
-      "dialogue": [{"who": "Kaze", "line": "Deuxième palier… Ailes du vent !"}],
+      "motion": "He pushes himself back up to his feet with a stubborn grin as the two wind wings spread wide and beat once, blowing mist and dust away from him; his scarf rises and glows; small debris swirls around him. The camera slowly pushes in.",
+      "dialogue": [
+        {
+          "who": "Kaze",
+          "line": "Pas encore fini ! Deuxième palier… Ailes du vent !"
+        }
+      ],
       "sfx": "deep wind roar swelling, wing beat whump"
     },
     {
@@ -108,11 +154,18 @@
       "dur": 3.2,
       "seconds": 4,
       "size": "MS",
-      "cast": ["taiga"],
-      "frame": "Taiga stands in the cracked stone plaza as power tier 2 erupts: glowing orange magma crack lines spread up his arms from his fists, his crimson ponytail catches fire, steam hisses up from the stones under his bare feet, he grins with wide excited eyes",
+      "cast": [
+        "taiga"
+      ],
+      "frame": "Taiga stands in the cracked stone plaza laughing with delight, eyes wide and shining, rolling one shoulder as he settles into a low balanced stance, as power tier 2 erupts: glowing orange magma crack lines spread up his arms from his fists, his crimson ponytail catches fire, steam hisses up from the stones under his bare feet",
       "framing": "medium shot from the knees up, low angle, 35mm lens, Taiga on the right third facing left, the cedar trunk out of focus behind him",
-      "motion": "The magma cracks glow brighter and spread higher up his arms, his burning ponytail flickers, steam and embers rise around him, the stones under his feet glow red. He clenches both fists. Fixed camera.",
-      "dialogue": [{"who": "Taiga", "line": "Enfin ! Ça devient intéressant !"}],
+      "motion": "He laughs and sinks into his stance; the magma cracks glow brighter and spread higher up his arms, his burning ponytail flickers, steam and embers rise around him, the stones under his feet glow red. Fixed camera.",
+      "dialogue": [
+        {
+          "who": "Taiga",
+          "line": "Ha ha ! Tu es devenu fort ! Moi aussi, je monte d'un cran !"
+        }
+      ],
       "sfx": "lava rumble, steam hiss, fire whoosh"
     },
     {
@@ -120,24 +173,34 @@
       "dur": 3.4,
       "seconds": 4,
       "size": "LS",
-      "cast": ["kaze", "taiga"],
-      "frame": "round two around the giant cedar: Kaze with his teal wind wings dives from the upper left toward Taiga, Taiga with burning ponytail and magma-cracked arms kicks off the cedar trunk from the right and swings a glowing roundhouse kick upward, Kaze's knee and Taiga's shin about to collide, bark and leaves bursting off the trunk",
+      "cast": [
+        "kaze",
+        "taiga"
+      ],
+      "frame": "round two around the giant cedar, Kaze's trick: with one beat of his teal wind wings Kaze has torn a whole string of glowing paper lanterns loose and hurled it like a whip across Taiga's face as a screen, while Kaze himself dives from the upper left behind it knee-first; Taiga, burning ponytail and magma-cracked arms, grins because he has read the trick and is already swinging a glowing shin upward to meet the knee, bark and leaves bursting off the trunk",
       "framing": "wide action shot, dutch angle 15 degrees, 24mm lens, the cedar trunk as a vertical band in the centre-right, Kaze upper left, Taiga right, both full body, speed lines behind both",
-      "motion": "The knee and the shin collide quickly; a burst of teal wind and orange embers explodes between them, bark and leaves scatter, both bodies recoil. Handheld camera shake on the hit.",
+      "motion": "The lantern string whips past Taiga's face; he ducks under it laughing and his shin meets Kaze's diving knee: a burst of teal wind and orange embers explodes between them, lanterns, bark and leaves scatter, both bodies recoil. Handheld camera shake on the hit.",
       "speed": 1.3,
       "dialogue": [],
-      "sfx": "two kiai shouts, bone-crack impact, wood splintering, ember burst"
+      "sfx": "lantern string snapping, two kiai shouts, bone-crack impact, wood splintering, ember burst"
     },
     {
       "id": "s08",
       "dur": 2.8,
       "seconds": 3,
       "size": "CU",
-      "cast": ["kaze_final"],
-      "frame": "power tier 3: Kaze in his final Storm Hawk form, close on his face under the hawk-shaped wind visor, eyes glowing pure white-teal, calm and serious, mouth slightly open mid-word, the edges of his four wind wings framing his head, looking toward screen right",
+      "cast": [
+        "kaze_final"
+      ],
+      "frame": "power tier 3: Kaze in his final Storm Hawk form, close on his face under the hawk-shaped wind visor, eyes glowing pure white-teal, a fresh scrape on his cheek, jaw set in calm unbreakable determination, a small confident smile, mouth slightly open mid-word, the edges of his four wind wings framing his head, looking toward screen right",
       "framing": "close-up, eye level, 85mm lens, his face three-quarters toward screen right, swirling teal wind filling the background",
       "motion": "Fixed camera, static shot. The wind swirls around his face and the visor glows brighter. He says one short line. His head stays still and his face does not change.",
-      "dialogue": [{"who": "Kaze", "line": "Dernier palier. Voici tout ce que j'ai."}],
+      "dialogue": [
+        {
+          "who": "Kaze",
+          "line": "Je ne suis plus celui qui te courait après."
+        }
+      ],
       "sfx": "high hawk screech blended into wind, deep sub-bass hum"
     },
     {
@@ -145,11 +208,18 @@
       "dur": 2.8,
       "seconds": 3,
       "size": "CU",
-      "cast": ["taiga_final"],
-      "frame": "power tier 3: Taiga in his final Obsidian Volcano form, close on his face, eyes glowing molten orange, roaring with his mouth wide open, magma cracks on his neck, the floating obsidian shards behind his shoulders, his flaming ponytail, looking toward screen left",
+      "cast": [
+        "taiga_final"
+      ],
+      "frame": "power tier 3: Taiga in his final Obsidian Volcano form, close on his face, eyes glowing molten orange, the widest happiest grin of the whole fight showing his chipped tooth, laughing with his mouth open, magma cracks on his neck, the floating obsidian shards behind his shoulders, his flaming ponytail, looking toward screen left",
       "framing": "close-up, slightly low angle (the reverse of the previous shot), 85mm lens, his face three-quarters toward screen left, heat haze and embers in the background",
-      "motion": "Fixed camera, static shot. He roars, embers and heat haze pour upward around him, the obsidian shards behind him orbit slowly, the magma cracks pulse brighter. His head stays still and his face does not change.",
-      "dialogue": [{"who": "Taiga", "line": "Moi aussi !!"}],
+      "motion": "Fixed camera, static shot. He laughs out loud with joy, embers and heat haze pour upward around him, the obsidian shards behind him orbit slowly, the magma cracks pulse brighter. His head stays still and his face does not change.",
+      "dialogue": [
+        {
+          "who": "Taiga",
+          "line": "C'est ça ! C'est ce combat-là que j'attendais !"
+        }
+      ],
       "sfx": "volcanic roar, rock grinding, fire bursts"
     },
     {
@@ -157,12 +227,24 @@
       "dur": 3.4,
       "seconds": 4,
       "size": "LS",
-      "cast": ["kaze_final", "taiga_final"],
-      "frame": "the final blow, a perfect cross-counter in mid-air above the plaza: Storm Hawk Kaze from the left drives a spiralling lance of teal wind with his right fist, Obsidian Volcano Taiga from the right drives his armoured magma fist, their arms crossing so that each fist is about to strike the other's cheek at exactly the same moment",
+      "cast": [
+        "kaze_final",
+        "taiga_final"
+      ],
+      "frame": "the final blow, a perfect cross-counter in mid-air above the plaza: Storm Hawk Kaze from the left drives his right fist with a long pointed lance of teal wind wrapped along his forearm, Obsidian Volcano Taiga from the right drives his armoured magma fist with textbook form, their arms crossing so that each fist is about to strike the other's cheek at exactly the same moment, Kaze's face fiercely determined, Taiga's face grinning",
       "framing": "wide action shot, perfectly side-on profile view, eye level, 35mm lens, Kaze on the left half and Taiga on the right half, the crossed arms forming an X in the exact centre, teal light on the left, orange light on the right",
       "motion": "Both fists land at the same instant: teal wind and orange magma explode outward into a single sphere of white light that swallows both fighters, debris and lanterns blast away. Strong camera shake.",
       "speed": 1.25,
-      "dialogue": [{"who": "Kaze", "line": "Lance du Faucon !"}, {"who": "Taiga", "line": "Poing du Volcan !"}],
+      "dialogue": [
+        {
+          "who": "Kaze",
+          "line": "Lance du Faucon !"
+        },
+        {
+          "who": "Taiga",
+          "line": "Poing du Volcan !"
+        }
+      ],
       "sfx": "both attack names shouted over each other, then a half second of silence, then a huge double impact"
     },
     {
@@ -183,11 +265,27 @@
       "dur": 5.0,
       "seconds": 5,
       "size": "MS",
-      "cast": ["kaze", "taiga"],
+      "cast": [
+        "kaze",
+        "taiga"
+      ],
       "frame": "the draw: in a shallow smoking crater, Kaze and Taiga, both back to their normal forms, clothes torn and dusty, each with a matching bruise on the cheek, sit slumped back to back, Kaze on the left and Taiga on the right, both laughing tiredly and raising one fist over their shoulder toward each other, the fists about to bump",
       "framing": "medium two-shot, eye level, 50mm lens, Kaze on the left half facing left-of-camera in three-quarter, Taiga on the right half, their raised fists meeting at the top centre, the cedar and the last dusk light behind them, a few lantern papers drifting down",
       "motion": "Their raised fists bump together gently and both laugh, shoulders shaking. Lantern papers and dust drift down slowly, thin smoke rises from the crater. Gentle handheld drift, the camera slowly pushes in.",
-      "dialogue": [{"who": "Taiga", "line": "… Match nul ?"}, {"who": "Kaze", "line": "Match nul. La prochaine fois, je gagne."}, {"who": "Taiga", "line": "(rire) Compte là-dessus."}],
+      "dialogue": [
+        {
+          "who": "Taiga",
+          "line": "… Match nul ?"
+        },
+        {
+          "who": "Kaze",
+          "line": "Match nul. La prochaine fois, je gagne."
+        },
+        {
+          "who": "Taiga",
+          "line": "(rire) J'ai hâte !"
+        }
+      ],
       "sfx": "crackling embers, soft wind, both laughing, gentle music returns"
     }
   ],

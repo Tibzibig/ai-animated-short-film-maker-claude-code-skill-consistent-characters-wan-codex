@@ -8,13 +8,13 @@
       "file": "vo/s02_1_kaze.wav",
       "at": 3.85,
       "gain_db": 0,
-      "text": "Ça fait des années que j'attends ce jour."
+      "text": "Cette fois, c'est moi qui te rattrape !"
     },
     {
       "file": "vo/s03_1_taiga.wav",
       "at": 6.65,
       "gain_db": 0,
-      "text": "Alors ne me déçois pas !"
+      "text": "Génial ! Montre-moi tout ce que tu as appris !"
     },
     {
       "file": "vo/s04_1_kaze.wav",
@@ -26,25 +26,25 @@
       "file": "vo/s05_1_kaze.wav",
       "at": 12.65,
       "gain_db": 0,
-      "text": "Deuxième palier… Ailes du vent !"
+      "text": "Pas encore fini ! Deuxième palier… Ailes du vent !"
     },
     {
       "file": "vo/s06_1_taiga.wav",
       "at": 15.85,
       "gain_db": 0,
-      "text": "Enfin ! Ça devient intéressant !"
+      "text": "Ha ha ! Tu es devenu fort ! Moi aussi, je monte d'un cran !"
     },
     {
       "file": "vo/s08_1_kaze.wav",
       "at": 22.45,
       "gain_db": 0,
-      "text": "Dernier palier. Voici tout ce que j'ai."
+      "text": "Je ne suis plus celui qui te courait après."
     },
     {
       "file": "vo/s09_1_taiga.wav",
       "at": 25.25,
       "gain_db": 0,
-      "text": "Moi aussi !!"
+      "text": "C'est ça ! C'est ce combat-là que j'attendais !"
     },
     {
       "file": "vo/s10_1_kaze.wav",
@@ -74,7 +74,7 @@
       "file": "vo/s12_3_taiga.wav",
       "at": 38.3,
       "gain_db": 0,
-      "text": "(rire) Compte là-dessus."
+      "text": "(rire) J'ai hâte !"
     }
   ],
   "music": [
