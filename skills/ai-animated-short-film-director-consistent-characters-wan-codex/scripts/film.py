@@ -116,7 +116,11 @@ class Film:
             if len(refs) < MAX_REFS:
                 refs.append((self.root / extra["path"]).resolve())
                 lines.append(f"Image {len(refs)}: {extra['role']}")
-        cast_txt = " ".join(f"{self.cast(c)['name']}: {self.cast(c)['look']}." for c in s.get("cast", []))
+        cast_txt = " ".join(
+            f"{self.cast(c)['name']}: {self.cast(c)['look']}."
+            + (f" Performance direction: {self.cast(c)['spirit']}." if self.cast(c).get("spirit") else "")
+            for c in s.get("cast", [])
+        )
         subject = (cast_txt + " " + s.get("subject", "")).strip()
         orient = {"9:16": "tall 9:16 portrait", "16:9": "wide 16:9 landscape", "1:1": "square 1:1"}[self.aspect]
         p = [
