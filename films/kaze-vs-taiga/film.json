@@ -295,5 +295,17 @@
     "dur": 2,
     "title": "MATCH NUL.",
     "sub": "Kaze vs Taiga - Episode 1  |  a suivre..."
-  }
+  },
+  "video_prompts": [
+    {
+      "id": "standoff_10s",
+      "note": "Scène autonome de 10 s (face-à-face, montée de puissance), designs originaux. Non générée.",
+      "model": "animation_studio_video",
+      "duration": 10,
+      "resolution": "480p",
+      "aspect_ratio": "16:9",
+      "sound": true,
+      "prompt": "SOUND. No music. Wind through narrow streets, lantern strings creaking, leaves skittering on stone, a low rising hum of pressure under everything. No dialogue.\nSETTING. Kasumizato, an original mountain ninja village at dusk, evacuated and empty. Central stone plaza with a giant ancient cedar, a tall white waterfall behind, dark blue tiled rooftops stepping down the valley, strings of round white paper lanterns. Low amber sun from screen left, cool mist from the waterfall.\n10-second anime standoff. Two rivals meet in the plaza and their power starts to rise; nobody attacks yet.\nCHARACTERS. KAZE, always on screen LEFT facing right: wiry teenage wind ninja, messy short TEAL hair with one long strand over the forehead, bright stubborn amber eyes, thin white scar across the nose, very long white scarf, patched sleeveless charcoal-grey wrap tunic with a teal sash, scuffed steel forearm guards over taped knuckles, black tabi boots. Energetic, cheeky, determined; restless on his feet.\nTAIGA, always on screen RIGHT facing left: broad-shouldered young martial artist, wild CRIMSON hair in a thick high ponytail, warm open face, easy grin with one chipped tooth, sleeveless WHITE training gi with red trim, black belt tied twice, red cloth hand wraps, bare feet. Relaxed, joyful, excited by a strong opponent.\nNo other people. No headbands, no emblems, no energy beams, no energy balls in the palm, no clones.\nEDITING. Keep exactly 3 shots at the written times. Kaze left, Taiga right throughout. No extra cuts.\nLOOK. Bold clean ink lines, hard two-tone cel shading, warm dusk palette. Teal wind light gathers around Kaze, orange ember light around Taiga. Keep both silhouettes clearly separate.\nSHOTS.\n1 (0-3s) WIDE across the plaza, both full body, feet visible. Wind pushes leaves and dust between them; lanterns sway. Kaze rolls his shoulders, flashes a confident lopsided grin and drops into a low, springy stance.\n2 (3-7s) SLOW ARC around both fighters, under 45 degrees, staying on Kaze's side of the line. Taiga answers with a delighted grin, presses his fist into his open palm in a martial salute, then settles into a balanced stance. Thin teal wind ribbons start spiralling around Kaze's forearms; small orange sparks drift from Taiga's hand wraps.\n3 (7-10s) LOW WIDE profile. Their energies rise together: the stones between them crack in a thin line, dust lifts off the ground, lantern strings snap taut toward the edges of the frame, the cedar leaves shiver. Both hold their stances and stare, smiling.\nTALK. No dialogue, no words, no captions."
+    }
+  ]
 }
