@@ -1,0 +1,28 @@
+# Aperçu dry-run — Kaze vs Taiga
+# 16 images prévues (4 fiches de personnages + 12 premières images de plans)
+# Aucun PNG n'est créé et aucune API d'image/vidéo n'est appelée par ce fichier.
+# La scène standoff_10s est intégrée dans le plan s01 (ouverture de 10 s).
+ 
+## Chronologie
+01 s01 — Large establishing frame on both rooftops, Kaze left and Taiga right.
+02 s02 — Medium close-up of Kaze challenging Taiga as teal wind ribbons appear.
+03 s03 — Reverse close-up of Taiga answering with his martial salute and ember sparks.
+04 s04 — First aerial exchange: Kaze's spinning kick meets Taiga's precise parry and counter.
+05 s05 — Kaze slides back on the red bridge and opens his second-tier wind wings.
+06 s06 — Taiga powers up with magma cracks, burning ponytail and heat under his feet.
+07 s07 — Second exchange around the cedar: Kaze's lantern feint is read and countered.
+08 s08 — Kaze's Storm Hawk final-form close-up, preserving his exact face and costume.
+09 s09 — Taiga's Obsidian Volcano final-form close-up, preserving his chipped tooth and costume.
+10 s10 — Final simultaneous cross-counter, teal wind and orange magma colliding.
+11 s11 — Wide view of the split teal-orange light dome and shockwave over Kasumizato.
+12 s12 — Aftermath: both return to normal, back-to-back, laughing and bumping fists.
+
+## Références de personnages et images
+Designs d'origine: `film.json` / `cast/kaze_sheet.png`, `cast/taiga_sheet.png`, `cast/kaze_final_sheet.png`, `cast/taiga_final_sheet.png`.
+Images de plans attendues: `frames/s01.png` à `frames/s12.png`.
+Les PNG de référence et les 12 frames ne sont pas présents actuellement dans le dépôt; cette préparation ne les crée pas.
+
+## Vérification des prompts vidéo
+Les 12 jobs s01–s12 existent déjà dans `out/video_jobs.json` et `out/video_jobs.md`.
+Leur prompt de mouvement correspond au champ `motion` de la scène homonyme de `film.json`, augmenté des indications de performance `spirit` et du suffixe d'animation commun.
+Aucune vidéo n'est générée.
