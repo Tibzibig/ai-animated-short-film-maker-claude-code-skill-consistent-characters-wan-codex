@@ -4,7 +4,10 @@
 Il y a deux rivaux, trois paliers de puissance chacun, trois échanges, des dialogues, et le combat finit sur un match nul.
 
 > **Personnages originaux.** Kaze, Taiga et le village de Kasumizato sont des créations originales : designs,
-> pouvoirs et noms sont à toi. Ils ne reprennent ni personnages, ni transformations, ni lieux d'une franchise existante.
+> pouvoirs et noms sont à toi. Kaze reprend seulement des traits généraux associés au héros ninja déterminé et loyal
+> (énergie expressive, ténacité, créativité tactique) ; Taiga reprend seulement des traits généraux du combattant
+> optimiste qui aime s'entraîner et affronter des rivaux forts (joie du combat, humilité, arts martiaux).
+> Aucune apparence, tenue, transformation, technique nommée ou scène reconnaissable de Naruto ou Dragon Ball n'est copiée.
 
 ## Où on en est (0 crédit dépensé)
 | Étape | Statut |
