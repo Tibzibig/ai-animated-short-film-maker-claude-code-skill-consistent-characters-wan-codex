@@ -1,0 +1,171 @@
+{
+  "title": "Kaze vs Taiga - Episode 1 : Le duel sans vainqueur",
+  "slug": "kaze-vs-taiga-ep1",
+  "aspect": "16:9",
+  "engine": "14b",
+  "style": "2D cel-shaded Japanese TV anime still, bold clean ink outlines, flat colour with hard two-tone anime shading, dramatic rim light, painted background with atmospheric depth, speed lines only where stated, the exact drawing style of the character sheets; original characters, NOT based on any existing anime or manga franchise; NOT photoreal, NOT a 3D render",
+  "set": "a vast red-rock canyon arena at sunset: two tall flat-topped stone pillars on the left and right, a dusty canyon floor between them scattered with boulders, distant mesas fading into haze, a huge orange sun low on the horizon, streaks of violet cloud",
+  "light": "low golden sunset key from the back-left, cool violet sky fill, strong orange rim light on hair and shoulders; tense, epic rival-duel mood",
+  "palette": "sunset orange #F28C28, canyon red #B5452E, dusk violet #5B3F8C, wind teal #2BB3A3, storm blue #3D7BFF, bone white #F4F1EA",
+  "constraints": "screen direction is fixed for the whole film: Kaze is always on screen LEFT facing right, Taiga is always on screen RIGHT facing left; exactly two fighters, no one else; no weapons except Kaze's metal forearm guards; nobody wins, nobody is hurt badly",
+  "motion_suffix": "Smooth fluid hand-drawn 2D anime animation, consistent character design, the art style does not change.",
+  "cast": [
+    {
+      "id": "kaze",
+      "name": "Kaze",
+      "sheet": "cast/kaze_sheet.png",
+      "look": "wiry teenage ninja around 16, messy short teal hair with one long strand over the forehead, sharp amber eyes, a thin white scar across the bridge of the nose, long white scarf with frayed ends, sleeveless charcoal-grey wrap tunic with a teal sash, black fitted trousers wrapped at the shins, dull steel forearm guards, split-toe black tabi boots"
+    },
+    {
+      "id": "kaze_fox",
+      "name": "Kaze (fox-fire form)",
+      "sheet": "cast/kaze_fox_sheet.png",
+      "photos": ["cast/kaze_sheet.png"],
+      "look": "the same Kaze, same face, same clothes, in his transformed fox-fire form: a translucent cloak of violet flame wraps his body and streams behind him in three long fox-tail shapes, his teal hair lifts upward, his amber eyes glow with vertical slit pupils, faint violet flame markings run down both cheeks, his white scarf burns violet at the ends"
+    },
+    {
+      "id": "taiga",
+      "name": "Taiga",
+      "sheet": "cast/taiga_sheet.png",
+      "look": "broad-shouldered young martial artist around 19, wild crimson hair tied in a short high ponytail, thick dark eyebrows, big confident grin with one chipped tooth, a sleeveless white training gi with red trim and rolled torn hem, black belt tied twice, red cloth wraps on both hands and forearms, loose grey trousers, bare feet"
+    },
+    {
+      "id": "taiga_storm",
+      "name": "Taiga (storm form)",
+      "sheet": "cast/taiga_storm_sheet.png",
+      "photos": ["cast/taiga_sheet.png"],
+      "look": "the same Taiga, same face, same clothes, in his transformed storm form: his hair turns silver-white and flows upward like a flame, his eyes glow electric blue with no pupils, a crackling aura of blue lightning surrounds him, glowing blue vein-like lines trace his arms, the red hand wraps flutter loose, small rocks float around his feet"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "dur": 3.6,
+      "seconds": 4,
+      "size": "ELS",
+      "cast": ["kaze", "taiga"],
+      "frame": "the duel begins: Kaze stands on top of the left stone pillar and Taiga on top of the right pillar, small figures facing each other across the canyon, Kaze's white scarf and Taiga's ponytail already whipping in a strong wind, dust devils rising from the canyon floor between them",
+      "framing": "extreme wide establishing shot, slightly low angle from the canyon floor, 24mm lens, the two pillars framing the left and right thirds, the setting sun dead centre between them, lots of sky",
+      "motion": "Strong wind blows across the canyon: the scarf on the left and the ponytail on the right whip sideways, dust swirls up from the canyon floor, clouds drift. Both figures stay still and stare at each other. The camera slowly pushes in."
+    },
+    {
+      "id": "s02",
+      "dur": 2.6,
+      "seconds": 3,
+      "size": "MCU",
+      "cast": ["kaze"],
+      "frame": "Kaze smirks and raises two fingers of his right hand in front of his chin in a ninja focus sign, eyes narrowed toward screen right, his scarf flying behind him",
+      "framing": "medium close-up from the chest up, eye level, 85mm lens, his face three-quarters toward screen right, the orange sky and violet clouds a soft blur behind him",
+      "motion": "Fixed camera, static shot. His scarf and hair whip in the wind. He narrows his eyes and his smirk widens slightly. His head stays still and his face does not change. Dust drifts past."
+    },
+    {
+      "id": "s03",
+      "dur": 2.6,
+      "seconds": 3,
+      "size": "MCU",
+      "cast": ["taiga"],
+      "frame": "Taiga grins wide and cracks the knuckles of his wrapped right fist inside his left palm, eyes locked toward screen left, his ponytail flying",
+      "framing": "medium close-up from the chest up, slightly low angle (the reverse of the previous shot), 85mm lens, his face three-quarters toward screen left, distant mesas and haze soft behind him",
+      "motion": "Fixed camera, static shot. He presses his fist into his palm and his grin grows. His ponytail and the loose ends of his hand wraps flutter in the wind. His head stays still and his face does not change."
+    },
+    {
+      "id": "s04",
+      "dur": 3.0,
+      "seconds": 4,
+      "size": "LS",
+      "cast": ["kaze", "taiga"],
+      "frame": "the first clash in mid-air above the canyon: Kaze flying in from the left blocks Taiga's punch with his crossed steel forearm guards, Taiga flying in from the right drives his wrapped fist into the guards, a bright white impact flash between them and a ring of dust and air bursting outward",
+      "framing": "full-body wide action shot, low angle, 24mm lens, the two fighters locked in the centre of the frame, dynamic foreshortening, speed lines radiating from the impact point, the canyon walls far below",
+      "motion": "The shockwave ring bursts outward and dust explodes below. Both fighters are pushed apart quickly, Kaze flies back to the left and Taiga flies back to the right, their clothes and hair snapping. Handheld camera shake on the hit.",
+      "speed": 1.3
+    },
+    {
+      "id": "s05",
+      "dur": 3.2,
+      "seconds": 4,
+      "size": "MS",
+      "cast": ["kaze", "kaze_fox"],
+      "frame": "Kaze, landed in a low crouch on the canyon floor, wipes a scuff from his cheek and starts to transform: thin wisps of violet fox-fire begin to curl up from his shoulders and feet, his eyes beginning to glow, dust still settling around him",
+      "framing": "medium shot from the knees up, low angle, 35mm lens, Kaze on the left third facing right, empty canyon floor to the right of him, the sun behind him making a halo",
+      "motion": "Violet flames rise from his shoulders and feet and wrap around his body, growing into a flowing cloak; his hair lifts upward and his eyes start to glow amber. Dust and small pebbles swirl around him. The camera slowly pushes in."
+    },
+    {
+      "id": "s06",
+      "dur": 2.4,
+      "seconds": 3,
+      "size": "CU",
+      "cast": ["kaze_fox"],
+      "frame": "Kaze fully transformed: close on his face with glowing amber slit eyes and violet flame markings on his cheeks, the fox-fire cloak blazing around his head and shoulders, a confident small smile, looking toward screen right",
+      "framing": "close-up, eye level, 85mm lens, his face three-quarters toward screen right, the violet flames filling the background edges of the frame",
+      "motion": "Fixed camera, static shot. The violet flames flicker and roll around his face and shoulders. His eyes glow brighter. His head stays still and his face does not change."
+    },
+    {
+      "id": "s07",
+      "dur": 3.4,
+      "seconds": 4,
+      "size": "LS",
+      "cast": ["taiga_storm"],
+      "frame": "Taiga answers by transforming: standing with his feet planted wide and both fists pulled to his hips, roaring upward, his hair already silver-white and lifting like flame, blue lightning crackling around him, cracked rocks lifting off the ground around his feet",
+      "framing": "full-body shot, low angle, 24mm lens, Taiga in the right half of the frame facing left, the cracked canyon floor in the foreground, violet sky behind him",
+      "motion": "Blue lightning crackles and arcs around his body, the rocks around his feet rise slowly into the air, his silver hair and the loose hand wraps whip upward. The ground cracks further. The camera slowly tilts up.",
+      "speed": 1.15
+    },
+    {
+      "id": "s08",
+      "dur": 2.0,
+      "seconds": 3,
+      "size": "ECU",
+      "cast": ["taiga_storm"],
+      "frame": "extreme close-up on Taiga's transformed eyes glowing electric blue with no pupils, silver-white hair strands and small blue sparks crossing the frame, a fierce grin edge visible at the bottom, looking toward screen left",
+      "framing": "extreme close-up from brow to nose, eye level, 85mm lens, his face turned three-quarters toward screen left",
+      "motion": "Fixed camera, static shot. Small blue sparks jump across his brow and his hair strands sway. His eyes flare brighter once. His face does not change."
+    },
+    {
+      "id": "s09",
+      "dur": 3.4,
+      "seconds": 4,
+      "size": "LS",
+      "cast": ["kaze_fox", "taiga_storm"],
+      "frame": "the final clash: transformed Kaze rushing in from the left with a howling cyclone of violet fox-fire around his right fist, transformed Taiga rushing in from the right with a fist wrapped in blue lightning, the two fists about to meet in the exact centre, the ground cracking beneath them",
+      "framing": "wide action shot, eye level, 24mm lens, perfectly side-on profile view, Kaze on the left half and Taiga on the right half, the meeting point dead centre, speed lines behind both fighters",
+      "motion": "The two fists collide in the centre: violet fire and blue lightning burst outward into a growing sphere of white light, rocks and dust blast away from the impact. Strong camera shake. Both fighters strain against each other.",
+      "speed": 1.25
+    },
+    {
+      "id": "s10",
+      "dur": 2.6,
+      "seconds": 3,
+      "size": "ELS",
+      "cast": [],
+      "frame": "a giant dome of white, violet and blue light swelling up from the canyon floor between the two stone pillars, a shockwave ring racing across the canyon, dust walls rising, the sunset sky darkened around the glow",
+      "subject": "No people visible, only the explosion of light and the landscape.",
+      "framing": "extreme wide shot from far away and high up, 24mm lens, the dome of light in the centre, both stone pillars at the left and right edges",
+      "motion": "The dome of light swells and the shockwave ring races outward across the canyon, dust walls rise and roll toward the camera, clouds are pushed away. Fixed camera."
+    },
+    {
+      "id": "s11",
+      "dur": 3.6,
+      "seconds": 4,
+      "size": "LS",
+      "cast": ["kaze", "taiga"],
+      "frame": "the aftermath: in a smoking shallow crater, Kaze and Taiga, both back in their normal forms, clothes torn and dusty, lie flat on their backs side by side, heads close together, chests heaving, both laughing at the sky",
+      "framing": "high angle looking straight down from above, 35mm lens, the crater as a circle, Kaze lying on the left and Taiga on the right, thin smoke and settling dust around them",
+      "motion": "Both of them laugh, their chests rising and falling, thin smoke drifts across the crater and dust settles slowly. The camera slowly pulls up and away."
+    },
+    {
+      "id": "s12",
+      "dur": 3.4,
+      "seconds": 5,
+      "size": "MS",
+      "cast": ["kaze", "taiga"],
+      "frame": "no winner: still lying on their backs, Kaze and Taiga reach their fists toward each other and are about to bump them together, both grinning with eyes half closed, the last orange sunlight on their faces",
+      "framing": "medium two-shot at ground level, eye level with the ground, 50mm lens, Kaze's head and shoulder on the left, Taiga's on the right, the two fists meeting in the centre of the frame against the sunset sky",
+      "motion": "Their fists bump together gently and both of them laugh tiredly. A soft breeze moves their hair and Kaze's scarf; dust glitters in the low sun. Gentle handheld drift, the camera slowly pushes in."
+    }
+  ],
+  "endcard": {
+    "dur": 2.0,
+    "title": "AUCUN VAINQUEUR.",
+    "sub": "Kaze vs Taiga - Episode 1  |  a suivre..."
+  }
+}
