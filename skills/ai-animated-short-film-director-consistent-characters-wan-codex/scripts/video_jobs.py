@@ -26,14 +26,24 @@ def main():
     d = json.loads(path.read_text(encoding="utf-8"))
     root = path.parent
     jobs = []
+    cast_by_id = {c["id"]: c for c in d.get("cast", [])}
     for s in d["shots"]:
         need = float(s.get("in", 0)) + float(s["dur"]) * float(s.get("speed", 1.0))
         secs = a.seconds if need <= a.seconds else 10
+        performance = [
+            f"{cast_by_id[cid]['name']}: {cast_by_id[cid].get('spirit', '')}"
+            for cid in s.get("cast", [])
+            if cid in cast_by_id and cast_by_id[cid].get("spirit")
+        ]
+        prompt_parts = [s["motion"].strip()]
+        if performance:
+            prompt_parts.append("Character performance direction: " + " ".join(performance))
+        prompt_parts.append(d.get("motion_suffix", ""))
         jobs.append({
             "id": s["id"],
             "image": f"frames/{s['id']}.png",
             "image_exists": (root / "frames" / f"{s['id']}.png").exists(),
-            "prompt": (s["motion"].strip() + " " + d.get("motion_suffix", "")).strip(),
+            "prompt": " ".join(part for part in prompt_parts if part).strip(),
             "negative_prompt": NEG,
             "aspect": d.get("aspect", "16:9"),
             "seconds": secs,
