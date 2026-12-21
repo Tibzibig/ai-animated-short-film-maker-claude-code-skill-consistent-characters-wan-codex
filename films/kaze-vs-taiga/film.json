@@ -15,7 +15,7 @@
       "name": "Kaze",
       "sheet": "cast/kaze_sheet.png",
       "look": "wiry teenage wind ninja around 16, self-taught underdog: messy short teal hair with one long strand over the forehead, bright stubborn amber eyes, a lopsided determined grin, a thin white scar across the bridge of the nose, a very long white scarf with frayed ends, a patched sleeveless charcoal-grey wrap tunic with a teal sash tied in a knot on the left hip, black fitted trousers wrapped with white cloth at the shins, scuffed steel forearm guards over taped knuckles, split-toe black tabi boots",
-      "spirit": "Unstoppable determination: always gets back up, grins when hurt. Restless energy. Fights creatively and unpredictably: uses the wind and whatever is around him (lantern strings, roof tiles, his scarf) to trick the opponent. Grows stronger at every tier because he refuses to fall behind his rival."
+      "spirit": "Character inspiration: the broad personality traits of a determined, upbeat underdog hero—outspoken, loyal, playful under pressure, stubbornly optimistic, and unwilling to abandon a challenge. This is inspiration in temperament only, not an imitation of any existing character. Performance: energetic expressions, quick reactions, cheeky confidence, a fierce protective instinct, and a visible refusal to stay down. Combat style: inventive ninja-like footwork, feints, sudden angle changes, rapid close-range strikes, and creative use of wind to redirect loose objects and control the battlefield. Never create clones or duplicate fighters."
     },
     {
       "id": "kaze_final",
@@ -24,14 +24,15 @@
       "photos": [
         "cast/kaze_sheet.png"
       ],
-      "look": "the same Kaze, same face, same scar, same clothes, in his final form, the Storm Hawk: a sleek visor of compressed white-teal wind shaped like a hawk's head covers his brow, his teal hair streams straight back, his eyes glow pure white-teal, four huge translucent teal wings made of swirling wind spread from his back, his white scarf has become a long glowing teal ribbon of wind trailing behind him, thin bright teal wind lines spiral around his arms and legs"
+      "look": "the same Kaze, same face, same scar, same clothes, in his final form, the Storm Hawk: a sleek visor of compressed white-teal wind shaped like a hawk's head covers his brow, his teal hair streams straight back, his eyes glow pure white-teal, four huge translucent teal wings made of swirling wind spread from his back, his white scarf has become a long glowing teal ribbon of wind trailing behind him, thin bright teal wind lines spiral around his arms and legs",
+      "spirit": "Character inspiration: the broad personality traits of a determined, upbeat underdog hero—outspoken, loyal, playful under pressure, stubbornly optimistic, and unwilling to abandon a challenge. This is inspiration in temperament only, not an imitation of any existing character. Performance: energetic expressions, quick reactions, cheeky confidence, a fierce protective instinct, and a visible refusal to stay down. Combat style: inventive ninja-like footwork, feints, sudden angle changes, rapid close-range strikes, and creative use of wind to redirect loose objects and control the battlefield. Never create clones or duplicate fighters."
     },
     {
       "id": "taiga",
       "name": "Taiga",
       "sheet": "cast/taiga_sheet.png",
       "look": "broad-shouldered young martial artist around 19, warm open face with an easy cheerful grin and one chipped tooth, wild crimson hair tied in a thick high ponytail, thick dark eyebrows, relaxed loose-shouldered stance of a trained fighter, a sleeveless white training gi with red trim and a torn rolled hem, black belt tied twice, red cloth wraps on both hands and forearms, loose charcoal trousers, bare feet",
-      "spirit": "Pure joy of fighting: laughs and gets excited when the opponent gets stronger. Optimistic and generous, never cruel. Precise classical martial arts: clean stances, open-palm parries, footwork, counters at the last instant; studies and adapts to the opponent's tricks. Rises tier by tier because he wants the best possible fight."
+      "spirit": "Character inspiration: the broad personality traits of a cheerful martial-arts prodigy who loves training and welcomes stronger opponents—good-humoured, curious, humble, generous, and excited by a difficult fight. This is inspiration in temperament only, not an imitation of any existing character. Performance: relaxed confidence, open laughter, sincere respect for his rival, and growing excitement as the challenge intensifies. Combat style: disciplined martial arts, balanced stances, precise open-palm parries, fluid combinations, explosive footwork, aerial kicks, rapid counters, and controlled full-body energy surges; no copied signature poses or named attacks."
     },
     {
       "id": "taiga_final",
@@ -40,7 +41,8 @@
       "photos": [
         "cast/taiga_sheet.png"
       ],
-      "look": "the same Taiga, same face, same chipped tooth, same clothes, in his final form, the Obsidian Volcano: jagged black volcanic-rock armour plates have grown over his forearms, shoulders and shins with glowing orange magma seams between the plates, his skin shows glowing magma crack lines on the chest and neck, his crimson ponytail burns as a real flame, his eyes glow molten orange, a half-ring of floating black obsidian shards hovers behind his shoulders, heat haze and rising embers around him"
+      "look": "the same Taiga, same face, same chipped tooth, same clothes, in his final form, the Obsidian Volcano: jagged black volcanic-rock armour plates have grown over his forearms, shoulders and shins with glowing orange magma seams between the plates, his skin shows glowing magma crack lines on the chest and neck, his crimson ponytail burns as a real flame, his eyes glow molten orange, a half-ring of floating black obsidian shards hovers behind his shoulders, heat haze and rising embers around him",
+      "spirit": "Character inspiration: the broad personality traits of a cheerful martial-arts prodigy who loves training and welcomes stronger opponents—good-humoured, curious, humble, generous, and excited by a difficult fight. This is inspiration in temperament only, not an imitation of any existing character. Performance: relaxed confidence, open laughter, sincere respect for his rival, and growing excitement as the challenge intensifies. Combat style: disciplined martial arts, balanced stances, precise open-palm parries, fluid combinations, explosive footwork, aerial kicks, rapid counters, and controlled full-body energy surges; no copied signature poses or named attacks."
     }
   ],
   "tiers": {
@@ -262,7 +264,7 @@
     },
     {
       "id": "s12",
-      "dur": 5.0,
+      "dur": 5,
       "seconds": 5,
       "size": "MS",
       "cast": [
@@ -290,7 +292,7 @@
     }
   ],
   "endcard": {
-    "dur": 2.0,
+    "dur": 2,
     "title": "MATCH NUL.",
     "sub": "Kaze vs Taiga - Episode 1  |  a suivre..."
   }
